@@ -1,0 +1,53 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body{
+background-color: rgb(222, 236, 248);
+
+}header{
+padding: 20px 8%;
+
+}
+
+
+section {
+padding: 70px 8%;
+
+}
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+width: 100%;
+
+
+}
+
+.logo{
+font-weight: bold;
+font-size: 25px;
+
+}
+
+
+.logo-div{
+
+width: 30%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
